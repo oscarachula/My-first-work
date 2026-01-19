@@ -1,0 +1,89 @@
+html{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  font-family: 'Times New Roman', Times, serif;
+}
+
+
+.theme-toggle {
+    position: fixed;
+    top: 15px;
+    right: 20px;
+    z-index: 1000;
+}
+
+
+.theme-toggle input {
+    display: none;
+}
+
+ .toggle-label {
+    width: 50px;
+    height: 26px;
+    background: #ccc;
+     border-radius: 50px; 
+    position: relative;
+    display: block;
+    cursor: pointer; 
+    transition: background 0.4s ease;
+} 
+
+
+.toggle-label::after {
+    content: "";
+    width: 22px;
+    height: 22px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    transition: transform 0.4s ease;
+}
+
+
+#bg-toggle:checked + .toggle-label::after {
+    transform: translateX(24px);
+}
+
+
+#bg-toggle + .toggle-label {
+    background: #555;
+} 
+#bg-toggle:checked + .toggle-label + .background + body{
+    background: #555;
+}
+/* ---- THEME MODE ----- */
+
+/* Light Mode (default) */
+.page {
+    min-height: 100vh;
+    transition: background 0.3s ease, color 0.3s ease;  
+    color: black;
+}
+#bg-toggle:checked  + .toggle-label + .background{
+    background: #555;
+}
+
+
+
+/* Hero Section */
+.hero-section {
+    background: #0d6efd;
+    padding: 80px 20px;
+}
+
+.btn:hover{
+    background-color: lightblue;
+}
+
+.list-group-item{
+    background-color: #0d6efd;
+    color: white;
+}
+
+.animation {
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
